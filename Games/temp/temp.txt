@@ -1,0 +1,12 @@
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\src
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\res
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\savegames
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\temp
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\src\main
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\src\test
+[INFO] Файл уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\src\main\Main.java
+[INFO] Файл уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\src\main\Utils.java
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\res\drawables
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\res\vectors
+[INFO] Каталог уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\res\icons
+[INFO] Файл уже существует: C:\Users\Honor 14 PRO\IdeaProjects\NetologyLessons\Leesson_26_ReadFiles\src\HomeWork\Games\temp\temp.txt
